@@ -1,7 +1,5 @@
 # 💫 About Me:
-# 👋 Hi, I'm Ashutosh | Data Analyst & Analytics Engineer<br><br>**Bridging the gap between robust data architecture and executive strategy.**<br><br>I am a Data Analyst with 5+ years of experience and a Master’s in Computer Science from NJIT. My "secret sauce" is my background in Data Engineering—I don't just visualize data; I understand the pipelines and architectures that power it.<br><br>---<br><br>### 🚀 At a Glance<br>* **Certifications:** ❄️ SnowPro Core Certified | ☁️ AWS Certified Developer<br>* **The Technical Edge:** Specialized in Snowflake optimization and Python-based predictive modeling.<br>* **Recent Impact:** Optimized data validation workflows, improving accuracy by 15% and reducing manual verification time by 20%.<br><br>### 🛠 Tech Stack<br>* **Languages:** Python (Pandas, NumPy, Scikit-learn), SQL (PostgreSQL, Redshift), R, Shell.<br>* **Data Visualization:** Tableau (Desktop/Server), Power BI, Matplotlib/Seaborn.<br>* **Cloud & Warehousing:** Snowflake, AWS (S3, Redshift), Azure.<br>* **Tools & Methods:** Airflow, Git, Agile/Scrum, Statistical Modeling (Regression, Clustering).<br><br>### 📊 Professional Competencies<br>- **Analytics:** Hypothesis Testing, KPI Development, SLA Monitoring.<br>- **Engineering:** Complex Joins, Window Functions, ETL/ELT Performance Tuning.<br>- **Strategy:** Requirement Gathering, Data Storytelling for Executive Leadership.<br><br>---<br><br>📫 
-
-
+# 👋 Hi, I'm Ashutosh | Data Analyst & Analytics Engineer<br><br>**Bridging the gap between robust data architecture and executive strategy.**<br><br>I am a Data Analyst with 5+ years of experience and a Master’s in Computer Science from NJIT. My "secret sauce" is my background in Data Engineering—I don't just visualize data; I understand the pipelines and architectures that power it.<br><br>---<br><br>### 🚀 At a Glance<br>* **Certifications:** ❄️ SnowPro Core Certified | ☁️ AWS Certified Developer<br>* **The Technical Edge:** Specialized in Snowflake optimization and Python-based predictive modeling.<br>* **Recent Impact:** Optimized data validation workflows, improving accuracy by 15% and reducing manual verification time by 20%.<br><br>
 ## 🌐 Socials:
 [![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/ashu1903) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/aashutoshpandeyy) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ashuworktech@gmail.com) 
 
@@ -12,10 +10,8 @@
 ![](https://streak-stats.demolab.com/?user=aashutosh-pandey&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=aashutosh-pandey&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-### ✍️ Random Dev Quote
+#✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
----
-[![](https://komarev.com/ghpvc/?username=aashutosh-pandey&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
