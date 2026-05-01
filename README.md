@@ -6,7 +6,7 @@
 
 Data Analyst with 5+ years of experience specializing in high-integrity data modeling and large-scale insights. I bridge the gap between raw data architecture and executive strategy, ensuring every dashboard is backed by a robust, automated pipeline.
 
-[Portfolio](#) · [LinkedIn](https://linkedin.com/in/your-profile-url)
+[Portfolio](#) · [LinkedIn](https://linkedin.com/in/aashutoshpandeyy)
 
 ## 🚀 What I Ship
 
@@ -45,12 +45,16 @@ Data Analyst with 5+ years of experience specializing in high-integrity data mod
 
 **Amazon Web Services** → AWS Certified Developer – Associate
 
+**Google Cloud Platform** → GCP Certified Data Engineer - Associate
+
+**Oracle** → Oracle Certified Java Developer - Associate, Oracle Certified SQL Developer - Associate
+
 **Advanced Analytics** → Statistical Analysis, Scikit-learn, and Hypothesis Testing
 
 ## 📫 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile-url)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aashutoshpandeyy)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashuworktech@gmail.com)
 
 ---
 
