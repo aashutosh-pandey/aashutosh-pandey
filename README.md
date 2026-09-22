@@ -4,7 +4,7 @@
 
 > Most analysts describe the past. I build the architecture to predict the future.
 
-Data Analyst with 5+ years of experience specializing in high-integrity data modeling and large-scale insights. I bridge the gap between raw data architecture and executive strategy, ensuring every dashboard is backed by a robust, automated pipeline.
+Data Analyst with 6+ years of experience specializing in high-integrity data modeling and large-scale insights. I bridge the gap between raw data architecture and executive strategy, ensuring every dashboard is backed by a robust, automated pipeline.
 
 [Portfolio](#) · [LinkedIn](https://linkedin.com/in/aashutoshpandeyy)
 
